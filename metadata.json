@@ -1,0 +1,6 @@
+{
+  "name": "Waqas Guard",
+  "description": "WAQAS PHONE GUARD by WAQAS POS SOFTWARE — Native Android anti-theft security app with Screen-Off Protection, Table & Movement Alert, BLE Smartwatch Protection, Biometric & PIN Authentication, and Loud Siren Alarm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

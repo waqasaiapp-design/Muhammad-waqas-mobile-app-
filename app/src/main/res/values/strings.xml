@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Waqas Guard</string>
+    <string name="brand_title">WAQAS PHONE GUARD</string>
+    <string name="brand_developer">WAQAS POS SOFTWARE</string>
+    <string name="brand_tagline">Smart Security, Safe Mobile</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_modes">Modes</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_monitoring_name">Active Protection Monitor</string>
+    <string name="channel_monitoring_desc">Shows when anti-theft protection modes are actively monitoring.</string>
+    <string name="channel_alarm_name">Anti-Theft Siren Alarm</string>
+    <string name="channel_alarm_desc">Critical high-priority alerts when unauthorized activity is detected.</string>
+    <string name="channel_system_name">Security Reminders</string>
+    <string name="channel_system_desc">Post-reboot resume prompts and security health notifications.</string>
+
+    <!-- Foreground Notifications -->
+    <string name="notif_monitoring_title">Waqas Phone Guard Active</string>
+    <string name="notif_monitoring_body">Monitoring: %1$s</string>
+    <string name="notif_trusted_pause_btn">Trusted Lock (15s)</string>
+    <string name="notif_alarm_title">SECURITY ALARM TRIGGERED</string>
+    <string name="notif_alarm_body">Trigger: %1$s — Owner authentication required to stop.</string>
+    <string name="notif_boot_resume_title">Resume Phone Protection</string>
+    <string name="notif_boot_resume_body">Device restarted. Tap to re-arm your protection modes.</string>
+
+    <!-- Dashboard -->
+    <string name="status_armed">ARMED &amp; PROTECTED</string>
+    <string name="status_arming">ARMING IN %1$ds…</string>
+    <string name="status_disarmed">DISARMED</string>
+    <string name="status_alarm_active">ALARM TRIGGERED!</string>
+    <string name="status_active_modes_count">%1$d of 4 modes active</string>
+    <string name="quick_arm_all">Quick Arm All</string>
+    <string name="disarm_all">Disarm Protection</string>
+    <string name="stop_alarm_auth">Stop Alarm (Authenticate)</string>
+    <string name="last_security_event">Last Security Event</string>
+    <string name="no_events_yet">No security events recorded yet.</string>
+    <string name="owner_greeting">Protected for %1$s</string>
+
+    <!-- Four Protection Modes -->
+    <string name="mode_screen_off_title">Screen-Off &amp; Lock Protection</string>
+    <string name="mode_screen_off_short">Screen-Off</string>
+    <string name="mode_screen_off_desc">Triggers loud alarm when screen turns off or phone locks unexpectedly while armed.</string>
+    <string name="mode_table_move_title">Table &amp; Movement Anti-Theft</string>
+    <string name="mode_table_move_short">Table / Motion</string>
+    <string name="mode_table_move_desc">Uses calibrated accelerometer &amp; motion sensors to detect lifting, tilting, or displacement.</string>
+    <string name="mode_smartwatch_title">Smartwatch BLE Protection</string>
+    <string name="mode_smartwatch_short">Smartwatch</string>
+    <string name="mode_smartwatch_desc">Monitors paired Bluetooth Low Energy smartwatch connection and alerts on unexpected disconnect.</string>
+    <string name="mode_face_voice_title">Face &amp; Voice Owner Protection</string>
+    <string name="mode_face_voice_short">Biometric Guard</string>
+    <string name="mode_face_voice_desc">Enforces Android BiometricPrompt (Face/Fingerprint) + PIN security checks.</string>
+
+    <!-- Mode Actions & Controls -->
+    <string name="arm_mode">Arm Mode</string>
+    <string name="disarm_mode">Disarm</string>
+    <string name="trusted_screen_off_btn">Trusted Screen-Off Window (%1$ds)</string>
+    <string name="trusted_window_active">Trusted lock window active: %1$ds</string>
+    <string name="calibrate_sensor">Calibrate Stationary Baseline</string>
+    <string name="calibrated_ok">Sensor baseline calibrated</string>
+    <string name="test_motion_btn">Test Motion Trigger</string>
+    <string name="test_alarm_btn">Test Loud Alarm</string>
+    <string name="scan_ble_btn">Scan BLE Watches</string>
+    <string name="stop_scan_btn">Stop Scan</string>
+    <string name="reconnect_ble_btn">Reconnect Watch</string>
+    <string name="test_ble_disconnect_btn">Test Disconnect Alert</string>
+    <string name="sensitivity_label">Movement Sensitivity</string>
+    <string name="arming_delay_label">Arming Delay</string>
+    <string name="grace_period_label">BLE Disconnect Grace Period</string>
+
+    <!-- Limitations & Truthful Disclosures -->
+    <string name="screen_off_limitation_title">Android Platform Disclosure</string>
+    <string name="screen_off_limitation_body">Android does not allow third-party apps to intercept physical Power Button presses before the OS acts, block device shutdown, or identify who pressed the button. This mode monitors official ACTION_SCREEN_OFF, ACTION_USER_PRESENT, and Keyguard lock broadcasts via a Foreground Service and sounds the alarm immediately when an unexpected screen-off or lock occurs.</string>
+    <string name="ble_limitation_body">Supports Bluetooth Low Energy (BLE / GATT) smartwatches and bands visible to Android BLE scanning. Classic-only Bluetooth devices without BLE GATT are not supported. Unexpected disconnection outside the grace period triggers the alarm.</string>
+    <string name="face_voice_disclosure">Face &amp; Fingerprint use Android BiometricPrompt hardware security without storing templates. Android does not provide built-in biometric speaker verification; speech-to-text is not used for identity checks. PIN fallback is always required.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to Waqas Phone Guard</string>
+    <string name="onboarding_welcome_subtitle">Smart Security, Safe Mobile — Native anti-theft defense built by Waqas POS Software.</string>
+    <string name="onboarding_owner_title">Owner Profile</string>
+    <string name="onboarding_owner_hint">Enter owner full name</string>
+    <string name="onboarding_pin_title">Create Private Security PIN</string>
+    <string name="onboarding_pin_subtitle">Choose a 4 to 8 digit private PIN. Stored locally using salted PBKDF2-HMAC-SHA256.</string>
+    <string name="onboarding_biometric_title">Biometric Verification Setup</string>
+    <string name="onboarding_permissions_title">Required Security Permissions</string>
+    <string name="onboarding_tests_title">Verify Siren &amp; Motion Sensor</string>
+    <string name="onboarding_watch_title">Optional Smartwatch Pairing</string>
+    <string name="onboarding_complete_title">Security Setup Complete</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_skip">Skip for Now</string>
+    <string name="btn_finish_setup">Open Guard Dashboard</string>
+
+    <!-- Authentication & Lockout -->
+    <string name="auth_required_title">Owner Authentication Required</string>
+    <string name="auth_enter_pin">Enter Private PIN</string>
+    <string name="auth_verify_pin">Verify PIN</string>
+    <string name="auth_use_biometric">Use Fingerprint / Face</string>
+    <string name="auth_use_recovery">Use Owner Recovery Key</string>
+    <string name="auth_incorrect_pin">Incorrect PIN. %1$d attempts remaining.</string>
+    <string name="auth_locked_out">Too many failed attempts. Locked for %1$ds.</string>
+    <string name="recovery_code_title">Owner Recovery Code</string>
+    <string name="recovery_code_desc">Save this 12-character recovery key offline. You can use it to reset a forgotten PIN.</string>
+
+    <!-- History & Settings -->
+    <string name="history_title">Security Event History</string>
+    <string name="history_clear">Clear History</string>
+    <string name="filter_all">All</string>
+    <string name="filter_screen">Screen/Lock</string>
+    <string name="filter_motion">Movement</string>
+    <string name="filter_watch">Smartwatch</string>
+    <string name="filter_alarm">Alarms</string>
+    <string name="settings_title">Security Settings</string>
+    <string name="language_label">Language / زبان</string>
+    <string name="troubleshooting_title">Battery &amp; Device Compatibility</string>
+    <string name="alarm_tone_label">Alarm Siren Tone</string>
+    <string name="alarm_volume_label">Alarm Volume</string>
+    <string name="flashlight_label">Flashlight Strobe</string>
+    <string name="vibration_label">High-Intensity Vibration</string>
+    <string name="boot_resume_label">Post-Restart Resume Prompt</string>
+    <string name="app_version_label">App Version 1.0 (SDK 26–36)</string>
+</resources>

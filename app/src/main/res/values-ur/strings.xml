@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">وقاص گارڈ</string>
+    <string name="brand_title">وقاص فون گارڈ</string>
+    <string name="brand_developer">وقاص پی او ایس سافٹ ویئر</string>
+    <string name="brand_tagline">اسمارٹ سیکیورٹی، محفوظ موبائل</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ڈیش بورڈ</string>
+    <string name="nav_modes">موڈز</string>
+    <string name="nav_history">تاریخچہ</string>
+    <string name="nav_settings">ترتیبات</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_monitoring_name">فعال تحفظ مانیٹر</string>
+    <string name="channel_monitoring_desc">یہ ظاہر کرتا ہے کہ اینٹی تھیفٹ تحفظ موڈز فعال ہیں۔</string>
+    <string name="channel_alarm_name">اینٹی تھیفٹ سائرن الارم</string>
+    <string name="channel_alarm_desc">غیر مجاز سرگرمی کی صورت میں فوری ہنگامی الارم الرٹس۔</string>
+    <string name="channel_system_name">سیکیورٹی یاددہانیاں</string>
+    <string name="channel_system_desc">ری اسٹارٹ کے بعد تحفظ بحال کرنے کی اطلاعات۔</string>
+
+    <!-- Foreground Notifications -->
+    <string name="notif_monitoring_title">وقاص فون گارڈ فعال ہے</string>
+    <string name="notif_monitoring_body">نگرانی جاری: %1$s</string>
+    <string name="notif_trusted_pause_btn">محفوظ لاک (15 سیکنڈ)</string>
+    <string name="notif_alarm_title">سیکیورٹی الارم بج گیا</string>
+    <string name="notif_alarm_body">وجہ: %1$s — الارم بند کرنے کے لیے مالک کی تصدیق ضروری ہے۔</string>
+    <string name="notif_boot_resume_title">فون تحفظ بحال کریں</string>
+    <string name="notif_boot_resume_body">فون دوبارہ شروع ہوا ہے۔ تحفظ کے موڈز دوبارہ فعال کرنے کے لیے ٹیپ کریں۔</string>
+
+    <!-- Dashboard -->
+    <string name="status_armed">مسلح اور محفوظ</string>
+    <string name="status_arming">%1$d سیکنڈ میں فعال ہو رہا ہے…</string>
+    <string name="status_disarmed">غیر فعال</string>
+    <string name="status_alarm_active">الارم فعال ہے!</string>
+    <string name="status_active_modes_count">4 میں سے %1$d موڈز فعال</string>
+    <string name="quick_arm_all">سب موڈز فعال کریں</string>
+    <string name="disarm_all">تحفظ بند کریں</string>
+    <string name="stop_alarm_auth">الارم بند کریں (تصدیق)</string>
+    <string name="last_security_event">آخری سیکیورٹی واقعہ</string>
+    <string name="no_events_yet">ابھی تک کوئی سیکیورٹی واقعہ ریکارڈ نہیں ہوا۔</string>
+    <string name="owner_greeting">مالک: %1$s</string>
+
+    <!-- Four Protection Modes -->
+    <string name="mode_screen_off_title">اسکرین آف اور لاک پروٹیکشن</string>
+    <string name="mode_screen_off_short">اسکرین آف</string>
+    <string name="mode_screen_off_desc">اگر تحفظ فعال ہو اور اسکرین اچانک بند یا لاک ہو جائے تو تیز الارم بجاتا ہے۔</string>
+    <string name="mode_table_move_title">ٹیبل اور حرکت اینٹی تھیفٹ</string>
+    <string name="mode_table_move_short">ٹیبل / حرکت</string>
+    <string name="mode_table_move_desc">فون اٹھانے، جھکانے یا جگہ بدلنے کا پتہ لگانے کے لیے کیلیبریٹڈ موشن سینسر استعمال کرتا ہے۔</string>
+    <string name="mode_smartwatch_title">اسمارٹ واچ BLE پروٹیکشن</string>
+    <string name="mode_smartwatch_short">اسمارٹ واچ</string>
+    <string name="mode_smartwatch_desc">منسلک بلیو ٹوتھ لو انرجی اسمارٹ واچ کی نگرانی کرتا ہے اور رابطہ ٹوٹنے پر الرٹ دیتا ہے۔</string>
+    <string name="mode_face_voice_title">فیس اور بائیو میٹرک اونر پروٹیکشن</string>
+    <string name="mode_face_voice_short">بائیو میٹرک گارڈ</string>
+    <string name="mode_face_voice_desc">اینڈرائیڈ BiometricPrompt (چہرہ/فنگر پرنٹ) اور PIN سیکیورٹی نافذ کرتا ہے۔</string>
+
+    <!-- Mode Actions & Controls -->
+    <string name="arm_mode">فعال کریں</string>
+    <string name="disarm_mode">بند کریں</string>
+    <string name="trusted_screen_off_btn">محفوظ اسکرین آف ونڈو (%1$ds)</string>
+    <string name="trusted_window_active">محفوظ لاک ونڈو فعال: %1$ds</string>
+    <string name="calibrate_sensor">ساکت حالت کیلیبریٹ کریں</string>
+    <string name="calibrated_ok">سینسر بیس لائن کیلیبریٹ ہو گئی</string>
+    <string name="test_motion_btn">حرکت ٹیسٹ کریں</string>
+    <string name="test_alarm_btn">الارم ٹیسٹ کریں</string>
+    <string name="scan_ble_btn">واچ اسکین کریں</string>
+    <string name="stop_scan_btn">اسکین روکیں</string>
+    <string name="reconnect_ble_btn">دوبارہ جوڑیں</string>
+    <string name="test_ble_disconnect_btn">ڈس کنکٹ الرٹ ٹیسٹ</string>
+    <string name="sensitivity_label">حرکت کی حساسیت</string>
+    <string name="arming_delay_label">فعال ہونے کی تاخیر</string>
+    <string name="grace_period_label">BLE رابطہ ٹوٹنے کی مہلت</string>
+
+    <!-- Limitations & Truthful Disclosures -->
+    <string name="screen_off_limitation_title">اینڈرائیڈ سسٹم کی وضاحت</string>
+    <string name="screen_off_limitation_body">اینڈرائیڈ تھرڈ پارٹی ایپس کو پاور بٹن دبانے سے پہلے روکنے، فون بند ہونے سے روکنے، یا بٹن دبانے والے شخص کی شناخت کرنے کی اجازت نہیں دیتا۔ یہ موڈ Foreground Service کے ذریعے سرکاری ACTION_SCREEN_OFF، ACTION_USER_PRESENT اور Keyguard ایونٹس کی نگرانی کرتا ہے اور غیر متوقع اسکرین آف پر فوراً الارم بجاتا ہے۔</string>
+    <string name="ble_limitation_body">یہ موڈ بلیو ٹوتھ لو انرجی (BLE / GATT) اسمارٹ واچز کو سپورٹ کرتا ہے۔ عام کلاسک بلیو ٹوتھ ڈیوائسز شامل نہیں ہیں۔ مہلت ختم ہونے پر رابطہ ٹوٹنے کی صورت میں الارم بجے گا۔</string>
+    <string name="face_voice_disclosure">چہرہ اور فنگر پرنٹ اینڈرائیڈ BiometricPrompt ہارڈویئر سیکیورٹی استعمال کرتے ہیں اور کوئی ٹیمپلیٹ محفوظ نہیں کرتے۔ اینڈرائیڈ میں بلٹ ان اسپیکر ویریفکیشن موجود نہیں، اس لیے اسپیچ ٹو ٹیکسٹ کو آواز کی شناخت کے طور پر استعمال نہیں کیا جاتا۔ PIN متبادل ہمیشہ دستیاب ہے۔</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">وقاص فون گارڈ میں خوش آمدید</string>
+    <string name="onboarding_welcome_subtitle">اسمارٹ سیکیورٹی، محفوظ موبائل — وقاص پی او ایس سافٹ ویئر کی جانب سے۔</string>
+    <string name="onboarding_owner_title">مالک کا پروفائل</string>
+    <string name="onboarding_owner_hint">مالک کا پورا نام درج کریں</string>
+    <string name="onboarding_pin_title">پرائیویٹ سیکیورٹی PIN بنائیں</string>
+    <string name="onboarding_pin_subtitle">4 سے 8 ہندسوں کا PIN منتخب کریں۔ یہ سالٹڈ PBKDF2-HMAC-SHA256 کے ذریعے محفوظ رہتا ہے۔</string>
+    <string name="onboarding_biometric_title">بائیو میٹرک تصدیق</string>
+    <string name="onboarding_permissions_title">ضروری سیکیورٹی اجازتیں</string>
+    <string name="onboarding_tests_title">سائرن اور موشن سینسر ٹیسٹ</string>
+    <string name="onboarding_watch_title">اسمارٹ واچ جوڑنا (اختیاری)</string>
+    <string name="onboarding_complete_title">سیکیورٹی سیٹ اپ مکمل</string>
+    <string name="btn_continue">جاری رکھیں</string>
+    <string name="btn_back">واپس</string>
+    <string name="btn_skip">ابھی چھوڑیں</string>
+    <string name="btn_finish_setup">ڈیش بورڈ کھولیں</string>
+
+    <!-- Authentication & Lockout -->
+    <string name="auth_required_title">مالک کی تصدیق ضروری ہے</string>
+    <string name="auth_enter_pin">پرائیویٹ PIN درج کریں</string>
+    <string name="auth_verify_pin">PIN کی تصدیق کریں</string>
+    <string name="auth_use_biometric">فنگر پرنٹ / چہرہ استعمال کریں</string>
+    <string name="auth_use_recovery">ریکوری کلید استعمال کریں</string>
+    <string name="auth_incorrect_pin">غلط PIN۔ %1$d کوششیں باقی ہیں۔</string>
+    <string name="auth_locked_out">زیادہ غلط کوششیں۔ %1$d سیکنڈ کے لیے لاک۔</string>
+    <string name="recovery_code_title">مالک کی ریکوری کلید</string>
+    <string name="recovery_code_desc">اس 12 حروف کی کلید کو محفوظ جگہ لکھ لیں۔ بھولا ہوا PIN ری سیٹ کرنے کے لیے کام آئے گی۔</string>
+
+    <!-- History & Settings -->
+    <string name="history_title">سیکیورٹی ایونٹ ہسٹری</string>
+    <string name="history_clear">ہسٹری صاف کریں</string>
+    <string name="filter_all">سب</string>
+    <string name="filter_screen">اسکرین/لاک</string>
+    <string name="filter_motion">حرکت</string>
+    <string name="filter_watch">اسمارٹ واچ</string>
+    <string name="filter_alarm">الارم</string>
+    <string name="settings_title">سیکیورٹی ترتیبات</string>
+    <string name="language_label">زبان / Language</string>
+    <string name="troubleshooting_title">بیٹری اور ڈیوائس مطابقت</string>
+    <string name="alarm_tone_label">الارم سائرن ٹون</string>
+    <string name="alarm_volume_label">الارم والیوم</string>
+    <string name="flashlight_label">فلیش لائٹ اسٹروب</string>
+    <string name="vibration_label">تیز وائبریشن</string>
+    <string name="boot_resume_label">ری اسٹارٹ کے بعد تحفظ کی یاددہانی</string>
+    <string name="app_version_label">ایپ ورژن 1.0 (SDK 26–36)</string>
+</resources>
